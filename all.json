@@ -1,0 +1,417 @@
+{
+  "statistical_data": {
+    "friends_num": 28,
+    "active_num": 4,
+    "error_num": 24,
+    "article_num": 58,
+    "last_updated_time": "2026-12-12 12:57:53"
+  },
+  "article_data": [
+    {
+      "title": "华东师范大学党员转正公示",
+      "created": "2026-12-02 00:00",
+      "link": "https://geoai.ecnu.edu.cn/2d/a9/c48289a798121/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "【公示】教育学部团委关于26-27学年秋季学期确定发展对象人选公示",
+      "created": "2026-12-02 00:00",
+      "link": "https://ed.ecnu.edu.cn/2e/1d/c45918a798237/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "华东师范大学确定发展对象的公示",
+      "created": "2026-11-23 00:00",
+      "link": "https://geoai.ecnu.edu.cn/26/4e/c48289a796238/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "公示 | 数据科学与工程学院2025-2026学年校优秀学生、优秀学生干部和先进集体推荐名单公示（含计算机拔尖班）",
+      "created": "2026-11-20 00:00",
+      "link": "https://dase.ecnu.edu.cn/21/15/c41465a794901/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "华东师范大学2027年卓越工程师学院博士研究生招生工作办法（硕博连读、普通申请—考核）",
+      "created": "2026-11-19 00:00",
+      "link": "https://yjsy.ecnu.edu.cn/19/72/c42082a792946/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "【公示】教育学部关于 2025-2026学年校级优秀学生、优秀学生干部、先进集体的评选结果公示",
+      "created": "2026-11-19 00:00",
+      "link": "https://ed.ecnu.edu.cn/20/4d/c45918a794701/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "公示 | 关于2026年下半年数据科学与工程学院团员“推优入党”名单的公示",
+      "created": "2026-11-17 00:00",
+      "link": "https://dase.ecnu.edu.cn/1c/c2/c41465a793794/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "2025-2026学年华东师范大学优秀学生、优秀学生干部公示",
+      "created": "2026-11-17 00:00",
+      "link": "https://geoai.ecnu.edu.cn/1c/f3/c48289a793843/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "2025-2026学年华东师范大学空间人工智能学院优秀学生、优秀学生干部公示",
+      "created": "2026-11-17 00:00",
+      "link": "https://geoai.ecnu.edu.cn/1c/f1/c48289a793841/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "2027年数据科学与工程学院博士研究生招生工作办法（硕博连读、普通申请-考核）",
+      "created": "2026-11-12 00:00",
+      "link": "https://dase.ecnu.edu.cn/19/9b/c41465a792987/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "2027年信息与电子工程学院（集成电路科学与工程学院）博士生招生工作办法（硕博连读、普通申请-考核）",
+      "created": "2026-11-12 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/19/54/c4170a792916/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "2027年华东师范大学空间人工智能学院博士研究生招生工作办法",
+      "created": "2026-11-12 00:00",
+      "link": "https://geoai.ecnu.edu.cn/19/7a/c48289a792954/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "预告| 10月31日，与您相约2026年AI与无线接入网研讨会",
+      "created": "2026-10-29 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/0c/17/c4170a789527/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学空间人工智能学院2026年度研究生基础学业奖学金评选结果公示",
+      "created": "2026-10-16 00:00",
+      "link": "https://geoai.ecnu.edu.cn/00/b1/c48289a786609/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "公示 | 2026年度华东师范大学数据科学与工程学院研究生基础学业奖学金评审公示",
+      "created": "2026-10-15 00:00",
+      "link": "https://dase.ecnu.edu.cn/fc/ad/c41465a785581/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "【公示】2026年教育学部社会类奖助学金候选人名单公示",
+      "created": "2026-10-15 00:00",
+      "link": "https://ed.ecnu.edu.cn/fe/e3/c45918a786147/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "华东师范大学空间人工智能学院2026年度研究生基础学业奖学金评审实施细则",
+      "created": "2026-10-13 00:00",
+      "link": "https://geoai.ecnu.edu.cn/fd/21/c48289a785697/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "公示 | 2026年度华东师范大学数据科学与工程学院研究生基础学业奖学金实施细则",
+      "created": "2026-10-12 00:00",
+      "link": "https://dase.ecnu.edu.cn/f9/d3/c41465a719315/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "【公示】教育学部2026年10月党员转正公示",
+      "created": "2026-10-12 00:00",
+      "link": "https://ed.ecnu.edu.cn/fb/51/c45918a785233/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "【公示】2026年教育学部硕士研究生国家奖学金候选人名单公示",
+      "created": "2026-10-10 00:00",
+      "link": "https://ed.ecnu.edu.cn/f9/2d/c45918a784685/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "【公示】2026年教育学部博士研究生奖学金候选人名单公示",
+      "created": "2026-10-10 00:00",
+      "link": "https://ed.ecnu.edu.cn/f8/52/c45918a784466/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "公示 | 数据科学与工程学院2025-2026学年研究生奖学金评审公示",
+      "created": "2026-10-09 00:00",
+      "link": "https://dase.ecnu.edu.cn/f7/31/c41465a784177/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "公示 | 数据学院2025-2026学年研究生奖学金初评结果公示",
+      "created": "2026-10-08 00:00",
+      "link": "https://dase.ecnu.edu.cn/f5/82/c41465a783746/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "公示 | 计算机科学拔尖基地班2025-2026学年本科生奖学金评审结果公示",
+      "created": "2026-10-08 00:00",
+      "link": "https://dase.ecnu.edu.cn/f5/1f/c41465a783647/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "公示 | 数据科学与工程学院2025-2026学年本科生奖学金评审结果公示",
+      "created": "2026-10-08 00:00",
+      "link": "https://dase.ecnu.edu.cn/f5/1d/c41465a783645/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "华东师范大学信息与电子工程学院（集成电路科学与工程学院）2027年招收优秀应届本科毕业生免试攻读研究生（含直接攻博）复试结果（第四批）",
+      "created": "2026-10-01 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/f1/96/c4170a782742/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学信息与电子工程学院（集成电路科学与工程学院）2027年接收优秀应届本科毕业生免试攻读研究生综合考核名单（第三批）",
+      "created": "2026-10-01 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/f1/51/c4170a782673/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学卓越工程师学院再次组织推免复试的通知",
+      "created": "2026-09-30 00:00",
+      "link": "https://yjsy.ecnu.edu.cn/ef/fc/c42082a782332/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学信息与电子工程学院（集成电路科学与工程学院） 再次组织推免复试的通知",
+      "created": "2026-09-30 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/ef/f9/c4170a782329/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学信息与电子工程学院（集成电路科学与工程学院）2027年招收优秀应届本科毕业生免试攻读研究生（含直接攻博）复试结果（第三批）",
+      "created": "2026-09-29 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/ef/7d/c4170a782205/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学信息与电子工程学院（集成电路科学与工程学院）2027年接收优秀应届本科毕业生免试攻读研究生综合考核名单（第二批）",
+      "created": "2026-09-28 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/ee/a6/c4170a781990/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学空间人工智能学院2025-2026学年研究生奖学金评审实施细则（公示版）",
+      "created": "2026-09-28 00:00",
+      "link": "https://geoai.ecnu.edu.cn/ee/89/c48289a781961/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "华东师范大学空间人工智能学院2025-2026学年本科生奖学金评审实施细则（公示版）",
+      "created": "2026-09-28 00:00",
+      "link": "https://geoai.ecnu.edu.cn/ee/88/c48289a781960/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "华东师范大学信息与电子工程学院（集成电路科学与工程学院） 组织第二次推免复试的通知",
+      "created": "2026-09-24 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/ec/e9/c4170a781545/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学卓越工程师学院组织第二次推免复试的通知",
+      "created": "2026-09-24 00:00",
+      "link": "https://yjsy.ecnu.edu.cn/ec/c1/c42082a781505/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学空间人工智能学院组织第二次推免综合考核的通知",
+      "created": "2026-09-24 00:00",
+      "link": "https://geoai.ecnu.edu.cn/ec/ac/c48289a781484/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "公示 | 数据科学与工程学院 2025-2026 学年研究生奖学金评审细则",
+      "created": "2026-09-21 00:00",
+      "link": "https://dase.ecnu.edu.cn/e9/52/c41465a780626/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "计算机科学拔尖基地2025-2026学年本科生奖学金评审细则",
+      "created": "2026-09-21 00:00",
+      "link": "https://dase.ecnu.edu.cn/e9/0b/c41465a780555/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "数据科学与工程学院2025-2026学年本科生奖学金评审细则",
+      "created": "2026-09-21 00:00",
+      "link": "https://dase.ecnu.edu.cn/e9/07/c41465a780551/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "华东师范大学信息与电子工程学院（集成电路科学与工程学院）2027年招收优秀应届本科毕业生免试攻读研究生（含直接攻博）复试结果（第二批）",
+      "created": "2026-09-20 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/e7/18/c4170a780056/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学信息与电子工程学院（集成电路科学与工程学院）2027年招收优秀应届本科毕业生免试攻读研究生（含直接攻博）复试结果（第一批）",
+      "created": "2026-09-20 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/e5/fd/c4170a779773/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学党员转正公示",
+      "created": "2026-09-20 00:00",
+      "link": "https://geoai.ecnu.edu.cn/e6/63/c48289a779875/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "华东师范大学信息与电子工程学院（集成电路科学与工程学院）2027年接收优秀应届本科毕业生免试攻读研究生综合考核名单",
+      "created": "2026-09-17 00:00",
+      "link": "https://ieeic.ecnu.edu.cn/e3/36/c4170a779062/page.htm",
+      "author": "通信与电子工程学院",
+      "avatar": "./assets/cee.webp"
+    },
+    {
+      "title": "华东师范大学空间人工智能学院2026-2027学年助学保障对象认定公示（新生）",
+      "created": "2026-09-15 00:00",
+      "link": "https://geoai.ecnu.edu.cn/db/42/c48289a777026/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "华东师范大学空间人工智能学院2027年推免生综合考核实施细则",
+      "created": "2026-09-15 00:00",
+      "link": "https://geoai.ecnu.edu.cn/db/40/c48289a777024/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "华东师范大学卓越工程师学院2027年接收优秀应届本科毕业生免试攻读研究生（含直接攻博）预报名通知",
+      "created": "2026-08-26 00:00",
+      "link": "https://yjsy.ecnu.edu.cn/c7/d5/c42082a772053/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "数据科学与工程学院推荐优秀应届本科毕业生免试攻读研究生工作评审细则（2026）",
+      "created": "2026-08-25 00:00",
+      "link": "https://dase.ecnu.edu.cn/c9/e0/c41465a772576/page.htm",
+      "author": "数据科学与工程学院",
+      "avatar": "./assets/dase.webp"
+    },
+    {
+      "title": "第十二届“全国教育实证研究论坛”启动及征稿通知",
+      "created": "2026-07-30 00:00",
+      "link": "https://mp.weixin.qq.com/s/rfuVIUV8SHIgTh0rAAAuHg",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "华东师范大学空间人工智能学院2027年接收优秀应届本科毕业生免试攻读研究生（含本科直博）预报名通知",
+      "created": "2026-07-24 00:00",
+      "link": "https://geoai.ecnu.edu.cn/c3/bc/c48289a771004/page.htm",
+      "author": "空间人工智能学院",
+      "avatar": "./assets/geoai.webp"
+    },
+    {
+      "title": "华东师范大学教育学部2027年硕士研究生招生考试相关变化预公告",
+      "created": "2026-07-15 00:00",
+      "link": "https://ed.ecnu.edu.cn/c0/e6/c45918a770278/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "【公示】2026年“光荣在党50年”纪念章颁发对象补充公示名单",
+      "created": "2026-06-04 00:00",
+      "link": "https://ed.ecnu.edu.cn/a8/03/c45918a763907/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "教育学部关于2026年上半年入团发展对象的公示",
+      "created": "2026-05-22 00:00",
+      "link": "https://ed.ecnu.edu.cn/a0/a4/c45918a762020/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "关于推选共青团华东师范大学教育学部第三次代表大会代表的通知",
+      "created": "2026-05-15 00:00",
+      "link": "https://ed.ecnu.edu.cn/9b/48/c45918a760648/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "关于推选共青团华东师范大学教育学部第三届委员会委员候选人预备人选的通知",
+      "created": "2026-05-15 00:00",
+      "link": "https://ed.ecnu.edu.cn/9b/47/c45918a760647/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "关于推选华东师范大学教育学部第八次学生代表大会学生代表的通知",
+      "created": "2026-05-15 00:00",
+      "link": "https://ed.ecnu.edu.cn/9b/46/c45918a760646/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "关于推选华东师范大学教育学部第八次研究生代表大会研究生代表的通知",
+      "created": "2026-05-15 00:00",
+      "link": "https://ed.ecnu.edu.cn/9b/44/c45918a760644/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "关于推选华东师范大学教育学部第八届学生会主席团候选人预备人选的通知",
+      "created": "2026-05-15 00:00",
+      "link": "https://ed.ecnu.edu.cn/9b/43/c45918a760643/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    },
+    {
+      "title": "关于推选华东师范大学教育学部第八届研究生会主席团候选人预备人选的通知",
+      "created": "2026-05-15 00:00",
+      "link": "https://ed.ecnu.edu.cn/9b/42/c45918a760642/page.htm",
+      "author": "教育学部",
+      "avatar": "./assets/ed.webp"
+    }
+  ]
+}
